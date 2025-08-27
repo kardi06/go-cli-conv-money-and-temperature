@@ -18,7 +18,7 @@ var decRe = regexp.MustCompile(`^\s*([0-9]{1,3}(?:,[0-9]{3})*|[0-9]+)(?:\.([0-9]
 func ParseToCents(s string) (Amount, error) {
 	m := decRe.FindStringSubmatch(s)
 	if m == nil {
-		return 0, fmt.Errorf("invalid amount: %q", s)
+		return 0, fmt.Errorf("invalid amount %q", s)
 	}
 	intPart := strings.ReplaceAll(m[1], ",", "")
 	frac := "00"
