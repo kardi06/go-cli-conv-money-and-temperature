@@ -17,6 +17,7 @@ go run ./cmd/conv temp --from C --to F --value 37
 
 go run ./cmd/conv money --from IDR --to USD --amount 1500000
 # USD 15,000.00   (with example 1 USD = 15,000 IDR)
+```
 
 ---
 
